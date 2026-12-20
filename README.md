@@ -1,2 +1,3 @@
-# ed_tech_analysis
-# ed_tech_analysis
+EdTech analysis
+
+Analyzing activity on an EdTech platform using statistical methods and machine learning algorithms
